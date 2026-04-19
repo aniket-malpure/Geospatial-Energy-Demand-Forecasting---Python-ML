@@ -1,0 +1,16 @@
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.4.0
+geopandas==0.14.2
+shapely==2.0.2
+folium==0.15.1
+matplotlib==3.8.2
+seaborn==0.13.1
+requests==2.31.0
+python-dotenv==1.0.0
+shap==0.44.0
+joblib==1.3.2
+pyarrow==14.0.2
+tqdm==4.66.1
+census==0.8.22
+us==3.1.1
